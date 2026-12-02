@@ -5,14 +5,14 @@
     "email": "help@keeploop.app"
   },
   "metadata": {
-    "description": "Keeploop for Cursor. The personal context layer for your AI.",
-    "version": "0.27.19"
+    "description": "Keeploop for Grok Build (formerly Cursor). The personal context layer for your AI.",
+    "version": "0.27.20"
   },
   "plugins": [
     {
       "name": "keeploop",
       "source": "plugins/keeploop",
-      "description": "Your Mac's Mail, Calendar, Messages, Notes, Contacts and Slack in Cursor, through the Keeploop app. You choose what Cursor can see and do."
+      "description": "Your Mac's Mail, Calendar, Messages, Notes, Contacts and Slack in Grok Build (formerly Cursor), through the Keeploop app. You choose what Grok Build can see and do."
     },
     {
       "name": "keeploop-remote",

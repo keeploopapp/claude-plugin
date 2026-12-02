@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "keeploop",
-  "version": "0.27.19",
-  "description": "Your Mac's Mail, Calendar, Messages, Notes, Contacts and Slack in Cursor, through the Keeploop app. You choose what Cursor can see and do.",
+  "version": "0.27.20",
+  "description": "Your Mac's Mail, Calendar, Messages, Notes, Contacts and Slack in Grok Build (formerly Cursor), through the Keeploop app. You choose what Grok Build can see and do.",
   "author": {
     "name": "Keeploop",
     "email": "help@keeploop.app",
