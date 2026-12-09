@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Keeploop for Grok Build (formerly Cursor). The personal context layer for your AI.",
-    "version": "0.27.24"
+    "version": "0.27.25"
   },
   "plugins": [
     {
