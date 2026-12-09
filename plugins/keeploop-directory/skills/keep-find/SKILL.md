@@ -4,7 +4,7 @@ description: "Find a file someone sent you, or one sent while they were on Cc, b
 disable-model-invocation: true
 ---
 
-Use the Keeploop tools from whichever Keeploop connector this chat has: the Keeploop extension in the Claude app on my Mac, or Keeploop Remote on the web and phone. If both are there, use the extension. Their names may carry a prefix; use them by their Keeploop name. If no Keeploop connector is available, tell me to turn on the Keeploop extension or Keeploop Remote, and stop.
+Use the Keeploop tools from this plugin's Keeploop connector. Their names may carry a prefix; use them by their Keeploop name. If the Keeploop tools are not available, tell me to connect this plugin's Keeploop connector and sign in to Keeploop, and stop.
 
 Find an email attachment for me, using the Keeploop tools.
 What I am looking for: (the text I typed after the command)

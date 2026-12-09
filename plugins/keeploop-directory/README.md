@@ -11,7 +11,7 @@ what Claude can see and do.
 - **The Keeploop connector** at `https://mcp.keeploop.app/mcp`: search and read mail, threads
   and attachments; your calendar and free time; iMessage conversations; notes; contacts; Slack.
   Drafts and replies follow your rules on the Mac. It is the same server as the Keeploop
-  connector in Claude's directory, so if you add both you get one set of tools.
+  connector in Claude's directory.
 - **The `/keep-` commands**:
 
 | Command | What it does |
@@ -45,14 +45,10 @@ in Keeploop on your Mac.
 ## Claude Code on the same Mac
 
 This plugin reaches your Mac through Keeploop's connection service. If you use Claude Code on
-the Mac where Keeploop runs, the local plugin works on Keeploop Free, and with Pro it does more
-than this plugin can: monitors that wake your Claude Code session, sending texts and Slack
-messages, and writing notes within your permissions. Install it instead:
-
-```
-/plugin marketplace add keeploopapp/claude-plugin
-/plugin install keeploop@keeploop
-```
+the Mac where Keeploop runs, Keeploop's own Claude Code plugin, also named Keeploop, works on
+Keeploop Free, and with Pro it does more than this plugin can: monitors that wake your Claude
+Code session, sending texts and Slack messages, and writing notes within your permissions. The
+Keeploop app on your Mac shows how to set it up.
 
 ## Privacy
 
