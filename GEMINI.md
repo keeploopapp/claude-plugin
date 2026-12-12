@@ -19,7 +19,7 @@ Common requests and the tools that answer them:
 - **Thread summary:** what happened, decisions, open questions (`get_thread`).
 - **Draft:** a threaded reply in the user's voice; save a draft, never send unless asked
   (`get_voice_profile`, `save_reply_draft`).
-- **Find a file:** describe it, then read the best match (`find_attachments`, `read_attachment`).
+- **Find a file:** describe it, then read the best match (`find_attachments`, `read_attachment`; for a photo or screenshot sent in a text, `search_messages` then `read_message_attachment`).
 - **Waiting on others:** mail the user sent that nobody answered, oldest first (`search_mail`).
 - **Settings:** what this app may do, or a change proposed for approval on the Mac
   (`explain_access`, `propose_settings_change`).
