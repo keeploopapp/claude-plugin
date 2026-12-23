@@ -1,8 +1,28 @@
-# Keeploop plugins for Claude Code, Cursor, Gemini CLI, Grok Build and Grok Bot
+# Keeploop: Apple Mail, iMessage, Calendar and Notes MCP server for Mac
 
-[Keeploop](https://keeploop.app) is the personal context layer for your AI: a Mac menu bar app
-that lets the AI apps you already use read your Mail, Messages, Calendar, Notes and Slack, right
-on your Mac. Your data stays on your Mac until an AI app you connect asks for it, and you decide what each AI can see and do.
+[Keeploop](https://keeploop.app) is a Mac app and MCP server that lets the AI apps you already use
+search and read your Apple Mail, iMessages, Calendar, Notes, Contacts and Slack. It works with
+Claude, ChatGPT, Codex, Cursor, Gemini CLI, Grok and other MCP apps. Your data stays on your Mac
+until an AI app you connect asks for it, and you decide what each AI can see and do.
+
+- **Every account in Apple Mail**, including Gmail, Exchange and iCloud. No IMAP passwords, Node.js
+  or config files.
+- **It asks before it sends.** On a new install, every email or text waits for your approval on the
+  Mac. Set Block, Ask or Auto per AI app, account, label and contact.
+- **Free to search and read** from AI apps connected on the same Mac. Drafts, sending, monitors, and
+  AI apps that connect through the Keeploop URL (web, phone, Raycast) need Keeploop Pro, a one-time
+  purchase with a free trial.
+- **Signed with an Apple Developer ID and notarized by Apple.** [How to check your copy](https://keeploop.app/security#signed).
+
+[Download](https://keeploop.app/download) |
+[MCP tools on web and phone](https://keeploop.app/mcp-tools) |
+[Setup for each AI app](https://keeploop.app/your-ai-apps) |
+[Compared with LMCP, Macuse and others](https://keeploop.app/compare)
+
+Try asking: "What needs my reply today?", "Find the contract Sam sent me in October" or "When am I
+free for 30 minutes this week?"
+
+## What is in this repository
 
 This repository is the plugin marketplace for Keeploop. It has two plugins:
 
